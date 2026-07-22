@@ -1,0 +1,35 @@
+{
+  "name": "dci-season-data",
+  "version": "0.0.0",
+  "description": "Complete DCI seasons (2013–2019, 2022–2026) as ready-made SeasonData (shows + seasonInfo) for dci-score-predictor — no score sheets to type. Package code is MIT; the bundled season JSON data is CC-BY-SA-4.0 (same as the doeixd/dci-scores Kaggle dataset). See README.md.",
+  "license": "MIT",
+  "author": "Patrick Glenn",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./data/*.json": "./data/*.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "data",
+    "README.md",
+    "LICENSE-DATA"
+  ],
+  "keywords": [
+    "dci",
+    "drum-corps",
+    "season-data",
+    "dataset",
+    "dci-score-predictor"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doeixd/dci-season-data.git"
+  }
+}
